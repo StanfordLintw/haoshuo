@@ -1,0 +1,61 @@
+# ── 環境 / 金鑰 ──────────────────────────────
+.env
+.env.local
+.env.*.local
+*.key
+secrets/
+
+# ── 內部筆記 / Memory（含內網 IP、部署資訊）──
+memory/
+notes/
+
+# ── 個人截圖 / 素材 ──────────────────────────
+shots/
+S__*.jpg
+S__*.png
+*.jpg
+*.png
+# （保留 .md、程式碼，圖片不上傳）
+
+# ── Java / Maven ─────────────────────────────
+target/
+*.class
+*.jar
+*.war
+.mvn/wrapper/maven-wrapper.jar
+!.mvn/wrapper/maven-wrapper.properties
+
+# ── Node / Frontend ──────────────────────────
+node_modules/
+dist/
+.vite/
+frontend/dist/
+
+# ── IDE ──────────────────────────────────────
+.idea/
+*.iml
+.vscode/
+*.suo
+*.user
+
+# ── OS ───────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Log ──────────────────────────────────────
+*.log
+logs/
+/tmp/
+
+# ── 根目錄舊散檔（已整合到 backend/ frontend/）
+/ChatController.java
+/ClaudeService.java
+/useChat.ts
+/current.md
+/2025-XX-XX_範例任務筆記.md
+/*_SOUL.md
+
+# ── MCP 設定（含內網 IP）────────────────────
+mcp.json
+.claude/

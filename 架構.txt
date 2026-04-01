@@ -1,0 +1,17 @@
+後端 (Spring Boot)
+├── ClaudeService.java      ← 核心：串流對話 + 開卡偵測 + 多 Agent 人格
+├── ChatController.java     ← REST API：/api/chat/message、/stream、SSE
+├── KanbanController.java   ← REST API：看板 CRUD
+├── KanbanService.java      ← 看板邏輯（in-memory，之後換 PostgreSQL）
+├── ConversationHistory.java ← 防斷線：每個 Agent 獨立對話歷史
+└── WebSocketConfig.java    ← STOMP WebSocket 設定
+
+前端 (React + TypeScript)
+├── ChatView.tsx            ← 主聊天介面：串流顯示 + 看板同步
+├── useChat.ts              ← 串流 hook，fallback 到一般 API
+├── useKanban.ts            ← 看板狀態管理
+├── claude.ts               ← API client（stream / REST / kanban）
+└── App.css                 ← 完整 Design System（好說深色主題）
+
+社群分享
+└── community-post.md       ← 繁中技術分享文，可直接貼社群

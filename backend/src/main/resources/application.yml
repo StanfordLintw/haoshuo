@@ -1,0 +1,17 @@
+server:
+  port: 8080
+
+claude:
+  cli:
+    path: claude          # claude CLI 執行檔路徑（CT109 上確認 which claude）
+    model: claude-opus-4-6
+
+spring:
+  application:
+    name: haoshuo
+  webflux:
+    base-path: /
+
+logging:
+  level:
+    com.hdlab.haoshuo: DEBUG
